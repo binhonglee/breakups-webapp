@@ -33,7 +33,7 @@
     "@types/wicg-file-system-access": "2023.10.7",
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "5.1.2",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-next": "16.5.1",
     "jsdom": "31.2.0",
     "styled-jsx": "5.1.7",
